@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102403840039",
+    "project_id": "demoapp-2a51d",
+    "storage_bucket": "demoapp-2a51d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102403840039:android:567106d956fc099882d602",
+        "android_client_info": {
+          "package_name": "com.unipi.demoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe97J9AiXx1XP-a1o_AGt_-JJZIjW59Pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
